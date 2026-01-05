@@ -1,1 +1,0 @@
-# competition-ecom-backend
